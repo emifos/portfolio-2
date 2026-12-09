@@ -1,69 +1,219 @@
 import Image from "next/image";
 
+const skills = [
+  { name: "HTML", color: "text-badge-1" },
+  { name: "CSS", color: "text-badge-2" },
+  { name: "Tailwind CSS", color: "text-badge-3" },
+  { name: "JavaScript", color: "text-badge-4" },
+  { name: "React", color: "text-badge-5" },
+  { name: "Next.js", color: "text-badge-1" },
+  { name: "GitHub", color: "text-badge-2" },
+  { name: "VS Code", color: "text-badge-3" },
+  { name: "Figma", color: "text-badge-4" },
+  { name: "API", color: "text-badge-5" },
+  { name: "TypeScript", color: "text-badge-1" },
+  { name: "ESLint", color: "text-badge-2" },
+  { name: "Vercel", color: "text-badge-3" },
+  { name: "E2E Testing", color: "text-badge-4" },
+  { name: "Node.js", color: "text-badge-5" },
+  { name: "REST API", color: "text-badge-1" },
+];
+
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+    <main>
+      <section
+        id="about"
+        className="relative flex min-h-screen snap-start flex-col items-center justify-start gap-12 px-6 pt-40 pb-20 text-center md:flex-row md:justify-center md:py-20 md:text-left"
+      >
+        <div className="w-full max-w-xl">
+          <p className="text-accent mb-3 text-sm tracking-widest uppercase">
+            Welcome to my portfolio
           </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
+
+          <h1 className="mb-3 text-4xl font-bold sm:text-5xl">
+            Hi, I&apos;m Emilie Fosmo
+          </h1>
+
+          <h2 className="text-accent mb-6 text-2xl font-semibold">
+            Frontend Developer
+          </h2>
+
+          <p className="text-text/75 mb-8 leading-8">
+            Frontend development student with a background in nursing and a
+            strong interest in technology and digital solutions. I enjoy
+            exploring new technologies, learning new skills and creating
+            intuitive, user-friendly experiences. I&apos;m curious about
+            different areas of development and always eager to take on new
+            challenges.
+          </p>
+
           <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
+            href="mailto:emilie.fosmo@hotmail.com"
+            className="bg-accent text-background inline-block rounded-lg px-6 py-3 font-medium no-underline transition hover:-translate-y-1 hover:brightness-110"
           >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
+            Contact me
           </a>
         </div>
-      </main>
-    </div>
+
+        <div className="w-full max-w-xs md:max-w-sm">
+          <Image
+            src="/portfolio-bilde-2.png"
+            alt="Portrait of Emilie Fosmo"
+            width={400}
+            height={500}
+            className="h-auto w-full rounded-xl object-cover shadow-xl"
+          />
+        </div>
+
+        <a
+          href="#skills"
+          aria-label="Scroll to skills"
+          className="text-accent absolute bottom-8 left-1/2 -translate-x-1/2 text-3xl no-underline transition hover:translate-y-1"
+        >
+          <i className="fa-solid fa-arrow-down" aria-hidden="true"></i>
+        </a>
+      </section>
+      <section
+        id="skills"
+        className="relative flex min-h-screen snap-start flex-col justify-center px-6 py-20"
+      >
+        <div className="mx-auto w-full max-w-6xl">
+          <h2 className="mb-12 text-center text-3xl font-bold sm:text-4xl">
+            Skills
+          </h2>
+          <ul className="grid grid-cols-2 gap-6 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6">
+            {skills.map((skill) => (
+              <li
+                key={skill.name}
+                className={`bg-card rounded-lg border border-white/10 p-6 text-center font-medium transition hover:-translate-y-1 ${skill.color}`}
+              >
+                {skill.name}
+              </li>
+            ))}
+          </ul>
+        </div>
+        <a
+          href="#projects"
+          aria-label="Scroll to projects"
+          className="text-accent absolute bottom-8 left-1/2 -translate-x-1/2 text-3xl no-underline transition hover:translate-y-1"
+        >
+          <i className="fa-solid fa-arrow-down" aria-hidden="true"></i>
+        </a>
+      </section>
+      <section
+        id="contact"
+        className="relative flex min-h-screen snap-start flex-col justify-center px-6 py-20"
+      >
+        <div className="mx-auto w-full max-w-3xl">
+          <h2 className="mb-12 text-center text-3xl font-bold sm:text-4xl">
+            Contact Me
+          </h2>
+
+          <div className="grid w-full gap-6 sm:grid-cols-2">
+            <div className="bg-card flex flex-col items-center justify-center rounded-xl border border-white/10 p-8 text-center shadow-lg">
+              <Image
+                src="/portfolio-bilde-2.png"
+                alt=""
+                width={112}
+                height={112}
+                className="border-accent mb-5 h-28 w-28 rounded-full border-2 object-cover"
+              />
+
+              <ul className="text-text/80 space-y-4 text-sm">
+                <li>
+                  <i
+                    className="fa-regular fa-address-card text-accent mr-2"
+                    aria-hidden="true"
+                  ></i>
+                  Emilie Sofie Fosmo
+                </li>
+
+                <li>
+                  <i
+                    className="fa-regular fa-envelope text-accent mr-2"
+                    aria-hidden="true"
+                  ></i>
+                  <a
+                    href="mailto:emilie.fosmo@hotmail.com"
+                    className="text-text hover:text-accent break-all no-underline"
+                  >
+                    emilie.fosmo@hotmail.com
+                  </a>
+                </li>
+
+                <li>
+                  <i
+                    className="fa-solid fa-location-dot text-accent mr-2"
+                    aria-hidden="true"
+                  ></i>
+                  Asker, Norway
+                </li>
+              </ul>
+            </div>
+
+            <div className="bg-card flex flex-col items-center justify-center rounded-xl border border-white/10 p-8 text-center shadow-lg">
+              <h3 className="mb-5 text-center text-xl font-semibold sm:text-left">
+                Links
+              </h3>
+
+              <ul className="text-text/80 space-y-4 text-sm">
+                <li>
+                  <i
+                    className="fa-brands fa-github text-accent mr-2"
+                    aria-hidden="true"
+                  ></i>
+                  <a
+                    href="https://github.com/emifos"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-text hover:text-accent no-underline"
+                  >
+                    GitHub
+                  </a>
+                </li>
+
+                <li>
+                  <i
+                    className="fa-brands fa-linkedin text-accent mr-2"
+                    aria-hidden="true"
+                  ></i>
+                  <a
+                    href="https://www.linkedin.com/in/emilie-sofie-fosmo-1b9bb1228/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-text hover:text-accent no-underline"
+                  >
+                    LinkedIn
+                  </a>
+                </li>
+
+                <li>
+                  <i
+                    className="fa-solid fa-file text-accent mr-2"
+                    aria-hidden="true"
+                  ></i>
+                  <a
+                    href="/CV-Emilie.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-text hover:text-accent no-underline"
+                  >
+                    Download CV
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <a
+          href="#about"
+          aria-label="Back to top"
+          className="text-accent absolute bottom-8 left-1/2 -translate-x-1/2 text-3xl no-underline transition hover:-translate-y-1"
+        >
+          <i className="fa-solid fa-arrow-up" aria-hidden="true"></i>
+        </a>
+      </section>
+    </main>
   );
 }
