@@ -1,4 +1,5 @@
 import Image from "next/image";
+import ProjectCard from "@/app/components/ProjectCard";
 
 const skills = [
   { name: "HTML", color: "text-badge-1" },
@@ -30,15 +31,12 @@ export default function Home() {
           <p className="text-accent mb-3 text-sm tracking-widest uppercase">
             Welcome to my portfolio
           </p>
-
           <h1 className="mb-3 text-4xl font-bold sm:text-5xl">
             Hi, I&apos;m Emilie Fosmo
           </h1>
-
           <h2 className="text-accent mb-6 text-2xl font-semibold">
             Frontend Developer
           </h2>
-
           <p className="text-text/75 mb-8 leading-8">
             Frontend development student with a background in nursing and a
             strong interest in technology and digital solutions. I enjoy
@@ -47,7 +45,6 @@ export default function Home() {
             different areas of development and always eager to take on new
             challenges.
           </p>
-
           <a
             href="mailto:emilie.fosmo@hotmail.com"
             className="bg-accent text-background inline-block rounded-lg px-6 py-3 font-medium no-underline transition hover:-translate-y-1 hover:brightness-110"
@@ -55,7 +52,6 @@ export default function Home() {
             Contact me
           </a>
         </div>
-
         <div className="w-full max-w-xs md:max-w-sm">
           <Image
             src="/portfolio-bilde-2.png"
@@ -65,7 +61,6 @@ export default function Home() {
             className="h-auto w-full rounded-xl object-cover shadow-xl"
           />
         </div>
-
         <a
           href="#skills"
           aria-label="Scroll to skills"
@@ -102,6 +97,45 @@ export default function Home() {
         </a>
       </section>
       <section
+        id="projects"
+        className="relative flex min-h-screen snap-start flex-col justify-center px-6 py-20"
+      >
+        <div className="mx-auto w-full max-w-6xl">
+          <h2 className="mb-12 text-center text-3xl font-bold sm:text-4xl">
+            Projects
+          </h2>
+          <div className="grid grid-cols-1 justify-items-center gap-8 md:grid-cols-2 xl:grid-cols-3">
+            <ProjectCard
+              href="/projects/css-frameworks"
+              image=""
+              imageAlt="Screenshot of CSS frameworks project"
+              course="CSS Frameworks"
+              title="Connecta"
+              teaser="Her skal jeg skrive beskrivelse."
+              tags={["CSS"]}
+            />
+            <ProjectCard
+              href="/projects/js-frameworks"
+              image=""
+              imageAlt="Screenshot of JS frameworks project"
+              course="JS Frameworks"
+              title="E & T"
+              teaser="Her skal jeg skrive beskrivelse."
+              tags={["JavaScript"]}
+            />
+            <ProjectCard
+              href="/projects/semester-project-2"
+              image=""
+              imageAlt="Screenshot of semester project 2"
+              course="Semester Project 2"
+              title="Valora House"
+              teaser="Her skal jeg skrive beskrivelse."
+              tags={["JavaScript"]}
+            />
+          </div>
+        </div>
+      </section>
+      <section
         id="contact"
         className="relative flex min-h-screen snap-start flex-col justify-center px-6 py-20"
       >
@@ -109,7 +143,6 @@ export default function Home() {
           <h2 className="mb-12 text-center text-3xl font-bold sm:text-4xl">
             Contact Me
           </h2>
-
           <div className="grid w-full gap-6 sm:grid-cols-2">
             <div className="bg-card flex flex-col items-center justify-center rounded-xl border border-white/10 p-8 text-center shadow-lg">
               <Image
@@ -119,7 +152,6 @@ export default function Home() {
                 height={112}
                 className="border-accent mb-5 h-28 w-28 rounded-full border-2 object-cover"
               />
-
               <ul className="text-text/80 space-y-4 text-sm">
                 <li>
                   <i
@@ -128,7 +160,6 @@ export default function Home() {
                   ></i>
                   Emilie Sofie Fosmo
                 </li>
-
                 <li>
                   <i
                     className="fa-regular fa-envelope text-accent mr-2"
@@ -141,7 +172,6 @@ export default function Home() {
                     emilie.fosmo@hotmail.com
                   </a>
                 </li>
-
                 <li>
                   <i
                     className="fa-solid fa-location-dot text-accent mr-2"
@@ -151,12 +181,10 @@ export default function Home() {
                 </li>
               </ul>
             </div>
-
             <div className="bg-card flex flex-col items-center justify-center rounded-xl border border-white/10 p-8 text-center shadow-lg">
               <h3 className="mb-5 text-center text-xl font-semibold sm:text-left">
                 Links
               </h3>
-
               <ul className="text-text/80 space-y-4 text-sm">
                 <li>
                   <i
@@ -172,7 +200,6 @@ export default function Home() {
                     GitHub
                   </a>
                 </li>
-
                 <li>
                   <i
                     className="fa-brands fa-linkedin text-accent mr-2"
@@ -187,7 +214,6 @@ export default function Home() {
                     LinkedIn
                   </a>
                 </li>
-
                 <li>
                   <i
                     className="fa-solid fa-file text-accent mr-2"
