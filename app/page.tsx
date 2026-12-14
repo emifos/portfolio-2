@@ -107,33 +107,46 @@ export default function Home() {
           <div className="grid grid-cols-1 justify-items-center gap-8 md:grid-cols-2 xl:grid-cols-3">
             <ProjectCard
               href="/projects/css-frameworks"
-              image=""
+              image="/css-frameworks-img.jpg"
               imageAlt="Screenshot of CSS frameworks project"
               course="CSS Frameworks"
-              title="Connecta"
-              teaser="Her skal jeg skrive beskrivelse."
-              tags={["CSS"]}
+              title="Connecta Social Media"
+              teaser="A social media app with a login, feed and profile built with focus on Tailwind CSS."
+              tags={["Tailwind CSS", "HTML", "JavaScript"]}
             />
             <ProjectCard
               href="/projects/js-frameworks"
-              image=""
+              image="/js-frameworks-img-2.png"
               imageAlt="Screenshot of JS frameworks project"
               course="JS Frameworks"
-              title="E & T"
-              teaser="Her skal jeg skrive beskrivelse."
-              tags={["JavaScript"]}
+              title="E & T Online Shop"
+              teaser="An online shop where you can browse for products, built with focus on JS frameworks."
+              tags={[
+                "TypeScript",
+                "JavaScript",
+                "Tailwind CSS",
+                "React",
+                "Next.js",
+              ]}
             />
             <ProjectCard
               href="/projects/semester-project-2"
-              image=""
+              image="/semester-project-img.jpg"
               imageAlt="Screenshot of semester project 2"
               course="Semester Project 2"
-              title="Valora House"
-              teaser="Her skal jeg skrive beskrivelse."
-              tags={["JavaScript"]}
+              title="Valora House Auction Site"
+              teaser="A auction site where users can create listings and place bids."
+              tags={["JavaScript", "HTML", "Tailwind CSS"]}
             />
           </div>
         </div>
+        <a
+          href="#contact"
+          aria-label="Scroll to contact"
+          className="text-accent absolute bottom-8 left-1/2 -translate-x-1/2 text-3xl no-underline transition hover:translate-y-1"
+        >
+          <i className="fa-solid fa-arrow-down" aria-hidden="true"></i>
+        </a>
       </section>
       <section
         id="contact"

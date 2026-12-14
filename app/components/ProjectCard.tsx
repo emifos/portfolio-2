@@ -23,7 +23,7 @@ export default function ProjectCard({
   return (
     <Link
       href={href}
-      className="bg-card block w-full max-w-sm overflow-hidden rounded-xl border border-white/10 transition hover:-transition-y-1 hover:shadow-xl"
+      className="group bg-card block w-full max-w-sm overflow-hidden rounded-xl border border-white/10 transition hover:-translate-y-1 hover:shadow-xl"
     >
       <article>
         <div className="relative">
@@ -32,7 +32,7 @@ export default function ProjectCard({
             alt={imageAlt}
             width={600}
             height={400}
-            className="h-47 w-full object-cover"
+            className="h-56 w-full object-cover"
           />
           <ul className="absolute bottom-3 left-3 flex flex-wrap gap-2">
             {tags.map((tag) => (
@@ -42,13 +42,15 @@ export default function ProjectCard({
             ))}
           </ul>
         </div>
-        <div className="p-5">
+        <div className="p-6">
           <p className="text-accent text-sm pb-1">{course}</p>
           <h3 className="mb-3 text-xl font-semibold">{title}</h3>
           <p className="text-text/75 mb-4 line-clamp-2 text-sm leading-6">
             {teaser}
           </p>
-          <span className="text-accent text-sm font-medium">Read more</span>
+          <span className="bg-accent text-background inline-block rounded-lg px-4 py-2 text-sm font-medium no-underline transition group-hover:-translate-y-1 group-hover:brightness-110">
+            Read more
+          </span>
         </div>
       </article>
     </Link>
