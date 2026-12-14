@@ -107,11 +107,11 @@ export default function Home() {
           <div className="grid grid-cols-1 justify-items-center gap-8 md:grid-cols-2 xl:grid-cols-3">
             <ProjectCard
               href="/projects/css-frameworks"
-              image="/css-frameworks-img.jpg"
+              image="/css-frameworks-img-2.png"
               imageAlt="Screenshot of CSS frameworks project"
               course="CSS Frameworks"
               title="Connecta Social Media"
-              teaser="A social media app with a login, feed and profile built with focus on Tailwind CSS."
+              teaser="A social media app with a login, feed and profile built with a focus on Tailwind CSS."
               tags={["Tailwind CSS", "HTML", "JavaScript"]}
             />
             <ProjectCard
@@ -120,7 +120,7 @@ export default function Home() {
               imageAlt="Screenshot of JS frameworks project"
               course="JS Frameworks"
               title="E & T Online Shop"
-              teaser="An online shop where you can browse for products, built with focus on JS frameworks."
+              teaser="An online shop where you can browse products, built with focus on JS frameworks."
               tags={[
                 "TypeScript",
                 "JavaScript",
@@ -135,7 +135,7 @@ export default function Home() {
               imageAlt="Screenshot of semester project 2"
               course="Semester Project 2"
               title="Valora House Auction Site"
-              teaser="A auction site where users can create listings and place bids."
+              teaser="An auction site where users can create listings and place bids."
               tags={["JavaScript", "HTML", "Tailwind CSS"]}
             />
           </div>
