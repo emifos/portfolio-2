@@ -1,36 +1,74 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# **Portfolio - Emilie Sofie Fosmo**
 
-## Getting Started
+![Porfolio](/public/portfolio-image.jpg)
 
-First, run the development server:
+## **Live Site**
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+[Project Link](https://portfolio-2-emifos.vercel.app/)
+
+## **Description**
+
+A multipage portfolio website showcasing my frontend projects, skills and contact information. Each project has a teaser card on the home page and a dedicated article page with more details.
+
+### **Features**
+
+- Home page with About, Skills, Projects and Contact sections
+- Scroll snapping between sections
+- Teaser cards with thumbnail, title, short description and link to the article page
+- Article page for each project with:
+  - Title and copy link button
+  - Images with caption
+  - Link to live site (opens in a new tab)
+  - Link to the GitHub README (opens i a new tab)
+  - Detailed descriptions of the projects
+  - Tags
+- Responsive design for mobile, tablet and desktop
+- Mobile menu
+- Download CV
+
+### **Projects featured**
+
+| Course                | Project               |
+| --------------------- | --------------------- |
+| CSS Frameworks        | Connecta Social Media |
+| JavaScript Frameworks | E & T Online Shop     |
+| Semester Project 2    | Valora House Auction  |
+
+## **Built With**
+
+- React
+- Next.js
+- TypeScript
+- Tailwind CSS
+
+## **Getting Started**
+
+### **Installation**
+
+1. Clone the repository:
+
+```
+git clone https://github.com/emifos/portfolio-2.git
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+1. Go in to the project folder and install dependencies:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+cd portfolio-2
+npm install
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### **Running**
 
-## Learn More
+Start the development server:
 
-To learn more about Next.js, take a look at the following resources:
+```
+npm run dev
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Contact
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Emilie Sofie Fosmo
 
-## Deploy on Vercel
+emilie.fosmo@hotmail.com
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
